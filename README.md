@@ -47,7 +47,7 @@
 #### 🌐 [Unit-Billing Ecosystem](https://github.com/m000gg/unit-billing)
 <p>
   <a href="https://github.com/m000gg/unit-billing/releases/latest"><img src="https://img.shields.io/github/v/release/m000gg/unit-billing?style=flat-square&color=00F2FF&labelColor=161B22" alt="Unit-Billing Release" /></a>
-  <a href="https://github.com/m000gg/unit-billing"><img src="https://img.shields.io/badge/Core-Java%2021%20%7C%20Spring%20Boot%203-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Core" /></a>
+  <a href="https://github.com/m000gg/unit-billing"><img src="https://img.shields.io/badge/Core-Java%2025%20%7C%20Spring%20Boot%203-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Core" /></a>
   <a href="https://github.com/m000gg/unit-billing-plugins"><img src="https://img.shields.io/badge/Plugins-Sandboxed%20SPI-00F2FF?style=flat-square&labelColor=161B22" alt="Plugins" /></a>
   <a href="https://github.com/m000gg/unit-billing-landing"><img src="https://img.shields.io/badge/Landing-Docs%20%26%20Site-58A6FF?style=flat-square&labelColor=161B22" alt="Landing" /></a>
 </p>
