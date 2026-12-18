@@ -6,6 +6,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=00F2FF&center=true&vCenter=true&width=500&lines=Building+Digital+Realms;Solving+Complex+Puzzles;Coffee+Into+Code;Optimization+Addict" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <em>“Indefinite fears about the far future shouldn't stop us from making definite plans today.”</em><br/>
+  <sub>— <strong>Peter Thiel</strong>, <em>Zero to One</em></sub>
+</p>
+
 ---
 
 ### 🚀 Tech Stack Matrix
